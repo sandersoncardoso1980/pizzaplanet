@@ -4,26 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<title>Pizza Planet — A melhor do universo! | Ipatinga-MG</title>
-<meta name="description" content="A maior pizzaria do Vale do Aço, em Ipatinga-MG. A famosa pizza em pedaços, Pizza de Costela, playground gigante tipo parque, aniversários e delivery. Todos os dias, 19h às 23h.">
+<title>Pizza Planet — Pizzaria em Ipatinga | Pizza em pedaços no Vale do Aço</title>
+<meta name="description" content="Pizzaria em Ipatinga-MG: a Pizza Planet é a casa da pizza em pedaços em Ipatinga — escolha vários sabores em uma única ordem. Pizza de Costela, playground gigante, aniversários e delivery no Vale do Aço. Todos os dias, 19h às 23h.">
 <link rel="canonical" href="https://pizzaplanet.alquimia-digital.workers.dev/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pizzaplanet.alquimia-digital.workers.dev/">
-<meta property="og:title" content="Pizza Planet — A melhor do universo!">
-<meta property="og:description" content="A maior pizzaria do Vale do Aço: pizza em pedaços, Pizza de Costela, playground gigante e aniversários em Ipatinga-MG. Todos os dias, 19h às 23h.">
+<meta property="og:title" content="Pizza Planet — Pizzaria em Ipatinga | A melhor do universo!">
+<meta property="og:description" content="Pizza em pedaços em Ipatinga: vários sabores em uma única ordem, Pizza de Costela, playground gigante e aniversários na maior pizzaria do Vale do Aço. Todos os dias, 19h às 23h.">
 <meta property="og:image" content="https://pizzaplanet.alquimia-digital.workers.dev/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pizza Planet — A melhor do universo!">
-<meta name="twitter:description" content="Pizza em pedaços, Pizza de Costela e playground gigante em Ipatinga-MG. Todos os dias, 19h às 23h.">
+<meta name="twitter:title" content="Pizza Planet — Pizzaria em Ipatinga | A melhor do universo!">
+<meta name="twitter:description" content="Pizza em pedaços em Ipatinga-MG: vários sabores numa ordem só, Pizza de Costela e playground gigante no Vale do Aço. Todos os dias, 19h às 23h.">
 <meta name="twitter:image" content="https://pizzaplanet.alquimia-digital.workers.dev/assets/og.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/asset-e8c3fff1b4.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"Pizza Planet","slogan":"A melhor do universo!","url":"https://pizzaplanet.alquimia-digital.workers.dev/","image":"https://pizzaplanet.alquimia-digital.workers.dev/assets/og.jpg","servesCuisine":"Pizza","telephone":"+55-31-99065-4474","address":{"@type":"PostalAddress","streetAddress":"Av. Brasil, 975 — Iguaçu","addressLocality":"Ipatinga","addressRegion":"MG","addressCountry":"BR"},"openingHours":"Mo-Su 19:00-23:00","sameAs":["https://www.instagram.com/pizzaplanetipatinga/"]}
+{"@context":"https://schema.org","@type":"Restaurant","name":"Pizza Planet","slogan":"A melhor do universo!","url":"https://pizzaplanet.alquimia-digital.workers.dev/","image":"https://pizzaplanet.alquimia-digital.workers.dev/assets/og.jpg","description":"Pizzaria em Ipatinga-MG, casa da pizza em pedaços: vários sabores em uma única ordem, Pizza de Costela, playground gigante, aniversários e delivery no Vale do Aço.","servesCuisine":"Pizza","areaServed":["Ipatinga","Vale do Aço"],"telephone":"+55-31-99065-4474","address":{"@type":"PostalAddress","streetAddress":"Av. Brasil, 975 — Iguaçu","addressLocality":"Ipatinga","addressRegion":"MG","addressCountry":"BR"},"openingHours":"Mo-Su 19:00-23:00","sameAs":["https://www.instagram.com/pizzaplanetipatinga/"]}
 </script>
 <style>
 :root{
@@ -57,7 +58,7 @@ button{font-family:inherit;cursor:pointer}
   background-image:url("assets/asset-77511b1e72.svg");
   animation:grain 9s steps(6) infinite}
 @keyframes grain{0%,100%{transform:translate(0,0)}25%{transform:translate(-2%,3%)}50%{transform:translate(3%,-2%)}75%{transform:translate(-3%,-3%)}}
-@media (max-width:820px){.grain{display:none}}
+@media (max-width:820px){.grain{display:none}header.site{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}.badge-float{backdrop-filter:none;-webkit-backdrop-filter:none}}
 #glow{position:fixed;width:520px;height:520px;border-radius:50%;z-index:0;pointer-events:none;
   background:radial-gradient(circle,rgba(255,198,26,.13),rgba(109,40,217,.10) 45%,transparent 70%);
   transform:translate(-50%,-50%);left:50%;top:30%}
@@ -97,6 +98,20 @@ header.site{position:fixed;top:0;left:0;right:0;z-index:110;
 .btn-wa{background:linear-gradient(135deg,var(--yellow),var(--orange));color:#2a0a52;
   box-shadow:0 10px 34px rgba(255,106,0,.38)}
 .btn-wa:hover{box-shadow:0 14px 44px rgba(255,106,0,.55)}
+/* CTA principal: maior, com brilho vitral — prioridade sobre os secundários */
+.btn-primary{position:relative;overflow:hidden;isolation:isolate;
+  background:linear-gradient(135deg,#ffe45c 0%,var(--yellow) 34%,var(--orange) 78%,#ff4d00 100%);
+  color:#2a0a52;border:2px solid rgba(255,246,229,.75);
+  box-shadow:0 16px 48px rgba(255,106,0,.55),0 0 0 5px rgba(255,198,26,.16),inset 0 1px 0 rgba(255,255,255,.75)}
+.btn-primary::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.65) 50%,transparent 68%);
+  transform:translateX(-130%);animation:vitral 3.6s ease-in-out infinite}
+@keyframes vitral{0%,55%{transform:translateX(-130%)}85%,100%{transform:translateX(130%)}}
+.btn-primary:hover{box-shadow:0 20px 58px rgba(255,106,0,.68),0 0 0 6px rgba(255,198,26,.22),inset 0 1px 0 rgba(255,255,255,.85)}
+.hero-ctas .btn-primary{min-height:64px;padding:18px 40px;font-size:19px}
+.finale-ctas .btn-primary{min-height:68px;padding:19px 44px;font-size:19.5px}
+.nav .btn-primary{box-shadow:0 10px 34px rgba(255,106,0,.5),0 0 0 4px rgba(255,198,26,.14),inset 0 1px 0 rgba(255,255,255,.75)}
+@media (max-width:520px){.hero-ctas .btn-primary{width:100%;min-height:62px}.finale-ctas .btn-primary{width:100%}}
 .btn-ghost{background:rgba(255,246,229,.07);color:var(--cream);border:1.5px solid var(--line)}
 .btn-ghost:hover{border-color:var(--yellow);color:var(--yellow)}
 .btn svg{width:20px;height:20px;flex:none}
@@ -150,6 +165,34 @@ h1 .l3{display:block;font-size:.42em;letter-spacing:.06em;color:var(--cream);mar
   .bf1{left:2px}.bf2{right:2px}
 }
 @media (max-width:400px){h1{font-size:41px}.badge-float{font-size:13.5px;padding:10px 13px}}
+
+/* ---------- proposta de valor (logo após o hero) ---------- */
+.value-prop{padding-top:clamp(10px,2.5vh,26px);padding-bottom:clamp(18px,3.5vh,34px)}
+.vp-in{border-radius:30px;border:1.5px solid rgba(255,198,26,.5);padding:clamp(26px,4vw,46px);
+  background:radial-gradient(720px 360px at 88% -10%,rgba(255,106,0,.3),transparent 62%),
+             linear-gradient(150deg,rgba(59,20,112,.88),rgba(24,6,54,.94));
+  box-shadow:0 34px 90px rgba(0,0,0,.45)}
+.vp-in h2{font-size:clamp(26px,3.9vw,46px);margin:0;max-width:19em}
+.vp-lead{color:var(--muted);font-size:17.5px;margin:16px 0 0;max-width:46em}
+.vp-lead strong{color:var(--cream)}
+.vp-list{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;list-style:none;padding:0;margin:28px 0 0}
+.vp-list li{background:rgba(255,246,229,.055);border:1.5px solid var(--line);border-radius:20px;padding:18px 18px 16px}
+.vp-list b{display:flex;align-items:center;gap:9px;font-size:16.5px;line-height:1.3}
+.vp-list b span[aria-hidden]{font-size:21px}
+.vp-list li>span{display:block;color:var(--muted);font-size:14.5px;line-height:1.5;margin-top:7px}
+@media (max-width:980px){.vp-list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:420px){.vp-list{gap:10px}.vp-list li{padding:15px 14px 13px}.vp-list b{font-size:15.5px}}
+/* ---------- prova social real ---------- */
+.proof{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;margin-top:18px;
+  border:1.5px solid rgba(255,198,26,.45);border-radius:24px;padding:24px 28px;
+  background:radial-gradient(520px 240px at 0% 0%,rgba(255,198,26,.14),transparent 60%),var(--card)}
+.proof .proof-star{font-size:34px;line-height:1;color:var(--yellow);text-shadow:0 0 22px rgba(255,198,26,.6)}
+.proof p{margin:0;font-size:17.5px;max-width:38em;color:var(--muted)}
+.proof p strong{color:var(--cream)}
+.proof a{margin-left:auto;color:var(--yellow);font-weight:800;text-decoration:none;
+  border-bottom:2px solid rgba(255,198,26,.45);padding-bottom:2px;white-space:nowrap}
+.proof a:hover{border-bottom-color:var(--yellow)}
+@media (max-width:700px){.proof a{margin-left:0}}
 
 /* ---------- marquee ---------- */
 .marquee-wrap{overflow:hidden;padding:14px 0 4px}
@@ -258,7 +301,7 @@ h2 .hl{color:var(--yellow)} h2 .hl2{color:var(--orange)}
       <a href="#joguinho">Joguinho</a>
       <a href="#contato">Contato</a>
     </nav>
-    <a class="btn btn-wa magnetic" data-ga-cta="header-whatsapp" href="https://wa.me/5531990654474?text=Ol%C3%A1!%20Quero%20pedir%20na%20Pizza%20Planet%20%F0%9F%9A%80%F0%9F%8D%95" target="_blank" rel="noopener">
+    <a class="btn btn-wa btn-primary magnetic" data-ga-cta="header-whatsapp" href="https://wa.me/5531990654474?text=Ol%C3%A1!%20Quero%20pedir%20na%20Pizza%20Planet%20%F0%9F%9A%80%F0%9F%8D%95" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.64-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63m8.4-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
       Pedir agora
     </a>
@@ -273,21 +316,36 @@ h2 .hl{color:var(--yellow)} h2 .hl2{color:var(--orange)}
     <h1><span class="l1">Pizza</span><span class="l2">Planet</span><span class="l3">A melhor do universo!</span></h1>
     <p class="lead">A <strong>maior pizzaria do Vale do Aço</strong> e a casa da <strong>famosa pizza em pedaços</strong>: você prova vários sabores na mesma noite, as crianças decolam num playground gigante e a família inteira pousa na mesma mesa.</p>
     <div class="hero-ctas">
-      <a class="btn btn-wa magnetic" data-ga-cta="hero-whatsapp" href="https://wa.me/5531990654474?text=Ol%C3%A1!%20Quero%20pedir%20na%20Pizza%20Planet%20%F0%9F%9A%80%F0%9F%8D%95" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+      <a class="btn btn-wa btn-primary magnetic" data-ga-cta="hero-whatsapp" href="https://wa.me/5531990654474?text=Ol%C3%A1!%20Quero%20pedir%20na%20Pizza%20Planet%20%F0%9F%9A%80%F0%9F%8D%95" target="_blank" rel="noopener">Pedir no WhatsApp</a>
       <a class="btn btn-ghost magnetic" href="#experiencias">Ver as experiências</a>
     </div>
     <div class="hero-info">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Todos os dias · 19h às 23h</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>Av. Brasil, 975 — Iguaçu</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m12 3 2.5 5.6L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.7Z"/></svg>Playground gigante com monitores</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>24.892 seguidores no Instagram</span>
     </div>
   </div>
   <div class="hero-media">
-    <figure><img src="assets/asset-e8c3fff1b4.jpg" width="460" height="417" fetchpriority="high" alt="Foto real do Instagram da Pizza Planet: duas fatias levantadas de pizzas diferentes, com o queijo esticando — a famosa pizza em pedaços"></figure>
+    <figure><img src="assets/asset-e8c3fff1b4.jpg" width="460" height="417" fetchpriority="high" decoding="async" alt="Foto real do Instagram da Pizza Planet: duas fatias levantadas de pizzas diferentes, com o queijo esticando — a famosa pizza em pedaços"></figure>
     <div class="badge-float bf1"><span class="dot" aria-hidden="true">🍕</span><span>A famosa pizza em pedaços<small>um pedaço de cada sabor</small></span></div>
     <div class="badge-float bf2"><span class="dot" aria-hidden="true">🚀</span><span>Pizza de Costela<small>só a Pizza Planet tem no Vale do Aço</small></span></div>
   </div>
 </div>
+
+<!-- ================= PROPOSTA DE VALOR ================= -->
+<section class="value-prop" aria-label="O que é a Pizza Planet">
+  <div class="vp-in reveal">
+    <h2>Pizza em pedaços — <span class="hl">escolha vários sabores em uma única ordem</span></h2>
+    <p class="vp-lead">É isso, direto ao ponto: nesta <strong>pizzaria em Ipatinga</strong>, cada pedaço tem seu sabor e seu valor — você não precisa fechar uma pizza inteira de um sabor só. Peça no salão ou pelo delivery e prove um pedaço de cada planeta.</p>
+    <ul class="vp-list">
+      <li><b><span aria-hidden="true">🍕</span>Vários sabores</b><span>Um pedaço de cada: da calabresa à Pizza de Costela, na mesma ordem.</span></li>
+      <li><b><span aria-hidden="true">🛸</span>Playground gigante</b><span>Parque dentro da pizzaria, com monitores pra tripulação mirim.</span></li>
+      <li><b><span aria-hidden="true">🎂</span>Aniversários</b><span>Salão amplo e climatizado com área de festa decorada.</span></li>
+      <li><b><span aria-hidden="true">🛵</span>Delivery</b><span>Pedido e cardápio pelo WhatsApp, todos os dias das 19h às 23h.</span></li>
+    </ul>
+  </div>
+</section>
 
 <div class="marquee-wrap"><div class="marquee" aria-hidden="true"><div class="track" id="marqueeTrack"></div></div></div>
 
@@ -299,6 +357,11 @@ h2 .hl{color:var(--yellow)} h2 .hl2{color:var(--orange)}
     <div class="stat reveal"><b data-count="85192">85.192</b><span>visualizações no reel da maior pizzaria do Vale do Aço</span></div>
     <div class="stat reveal"><b data-count="241">241</b><span>posts de pizza, festa e playground no perfil oficial</span></div>
     <div class="stat reveal"><b>19h–23h</b><span>todos os dias, sem folga na estação espacial</span></div>
+  </div>
+  <div class="proof reveal">
+    <span class="proof-star" aria-hidden="true">★</span>
+    <p>Quem conhece, volta — e indica: uma <strong>influenciadora local</strong> já chamou a Pizza Planet de <strong>lugar preferido do filho dela</strong>. São <strong>24.892 seguidores</strong> e <strong>85.192 visualizações</strong> no reel que apresenta a maior pizzaria do Vale do Aço.</p>
+    <a data-ga-cta="prova-social-instagram" href="https://www.instagram.com/pizzaplanetipatinga/" target="_blank" rel="noopener">Ver no Instagram →</a>
   </div>
 </section>
 
@@ -423,12 +486,13 @@ footer.site{border-top:1.5px solid var(--line);background:rgba(18,4,42,.72);posi
 .foot nav a:hover{color:var(--yellow)}
 .foot .fine{width:100%;color:var(--muted);font-size:13.5px;line-height:1.65;border-top:1px solid var(--line);padding-top:20px}
 
-.wa-float{position:fixed;right:18px;z-index:105;width:62px;height:62px;border-radius:50%;
+.wa-float{position:fixed;right:18px;z-index:105;width:68px;height:68px;border-radius:50%;
   bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
-  background:linear-gradient(135deg,#2ee06f,#128c4a);display:flex;align-items:center;justify-content:center;
-  box-shadow:0 16px 42px rgba(18,140,74,.55);transition:transform .3s}
+  background:linear-gradient(135deg,#3df083,#12a150 60%,#0d7a3d);display:flex;align-items:center;justify-content:center;
+  border:2px solid rgba(255,246,229,.8);
+  box-shadow:0 18px 48px rgba(18,140,74,.62),0 0 0 5px rgba(46,224,111,.18),inset 0 1px 0 rgba(255,255,255,.7);transition:transform .3s}
 .wa-float:hover{transform:scale(1.09) rotate(4deg)}
-.wa-float svg{width:31px;height:31px;color:#fff}
+.wa-float svg{width:34px;height:34px;color:#fff}
 .wa-float::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(46,224,111,.55);animation:ring 2.4s ease-out infinite}
 @keyframes ring{0%{transform:scale(.86);opacity:1}100%{transform:scale(1.28);opacity:0}}
 
@@ -486,7 +550,7 @@ footer.site{border-top:1.5px solid var(--line);background:rgba(18,4,42,.72);posi
   <div class="sec-head reveal">
     <div class="sec-tag">Experiências numeradas</div>
     <h2>Cinco jeitos de <span class="hl">entrar em órbita</span></h2>
-    <p>Do pedaço avulso ao aniversário com a turma inteira: escolha a sua missão. Cardápio completo e valores de cada sabor, direto no WhatsApp da casa.</p>
+    <p>Do pedaço avulso ao aniversário com a turma inteira: escolha a sua missão na nossa pizzaria em Ipatinga. Cardápio completo e valores de cada sabor, direto no WhatsApp da casa.</p>
   </div>
 
   <div class="exp-list">
@@ -514,7 +578,7 @@ footer.site{border-top:1.5px solid var(--line);background:rgba(18,4,42,.72);posi
 
     <!-- 02 costela -->
     <article class="exp flip">
-      <figure class="reveal-mask tilt"><img src="assets/asset-53cb1ffead.jpg" width="1320" height="752" loading="lazy" alt="Foto real do Instagram da Pizza Planet: close da Pizza de Costela, com costela desfiada sob muçarela gratinada"></figure>
+      <figure class="reveal-mask tilt"><img src="assets/asset-53cb1ffead.jpg" srcset="assets/asset-90f9180eef.jpg 640w, assets/asset-53cb1ffead.jpg 1320w" sizes="(max-width:900px) 92vw, 46vw" width="1320" height="752" loading="lazy" decoding="async" alt="Foto real do Instagram da Pizza Planet: close da Pizza de Costela, com costela desfiada sob muçarela gratinada"></figure>
       <div class="reveal">
         <span class="exp-num">02 · CARRO-CHEFE</span>
         <h3>Pizza de <span class="hl">Costela</span></h3>
@@ -526,7 +590,7 @@ footer.site{border-top:1.5px solid var(--line);background:rgba(18,4,42,.72);posi
 
     <!-- 03 playground -->
     <article class="exp">
-      <figure class="reveal-mask tilt"><img src="assets/asset-2889486eff.jpg" width="720" height="460" loading="lazy" alt="Foto real do Instagram da Pizza Planet: estrutura colorida do playground gigante, com redes, plataformas e luzes"></figure>
+      <figure class="reveal-mask tilt"><img src="assets/asset-2889486eff.jpg" srcset="assets/asset-bd19a3052f.jpg 480w, assets/asset-2889486eff.jpg 720w" sizes="(max-width:900px) 92vw, 46vw" width="720" height="460" loading="lazy" decoding="async" alt="Foto real do Instagram da Pizza Planet: estrutura colorida do playground gigante, com redes, plataformas e luzes"></figure>
       <div class="reveal">
         <span class="exp-num">03 · PLANETA DAS CRIANÇAS</span>
         <h3>Playground <span class="hl2">gigante</span></h3>
@@ -541,7 +605,7 @@ footer.site{border-top:1.5px solid var(--line);background:rgba(18,4,42,.72);posi
 
     <!-- 04 aniversários -->
     <article class="exp flip">
-      <figure class="reveal-mask tilt"><img src="assets/asset-e8cd804dca.jpg" width="640" height="308" loading="lazy" alt="Foto real do Instagram da Pizza Planet: letreiro da fachada com o slogan da casa e balões coloridos da festa na entrada"></figure>
+      <figure class="reveal-mask tilt"><img src="assets/asset-e8cd804dca.jpg" srcset="assets/asset-9348c0f33d.jpg 480w, assets/asset-e8cd804dca.jpg 640w" sizes="(max-width:900px) 92vw, 46vw" width="640" height="308" loading="lazy" decoding="async" alt="Foto real do Instagram da Pizza Planet: letreiro da fachada com o slogan da casa e balões coloridos da festa na entrada"></figure>
       <div class="reveal">
         <span class="exp-num">04 · CELEBRAÇÃO</span>
         <h3>Aniversário <span class="hl">de outro planeta</span></h3>
@@ -681,15 +745,15 @@ footer.site{border-top:1.5px solid var(--line);background:rgba(18,4,42,.72);posi
   </div>
   <div class="gallery">
     <figure class="g-card reveal">
-      <img src="assets/asset-7d8edf73b0.jpg" width="1320" height="610" loading="lazy" alt="Foto real do Instagram da Pizza Planet: close da Pizza 5 Carnes, com fatias de calabresa, presunto e azeitonas">
+      <img src="assets/asset-7d8edf73b0.jpg" srcset="assets/asset-16d2eb5c16.jpg 640w, assets/asset-7d8edf73b0.jpg 1320w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 31vw" width="1320" height="610" loading="lazy" decoding="async" alt="Foto real do Instagram da Pizza Planet: close da Pizza 5 Carnes, com fatias de calabresa, presunto e azeitonas">
       <figcaption><b>Pizza 5 Carnes</b><span>Pra quem quer tudo de uma vez: o close é do perfil oficial da casa.</span></figcaption>
     </figure>
     <figure class="g-card reveal">
-      <img src="assets/asset-efc2764e05.jpg" width="726" height="904" loading="lazy" alt="Foto real do Instagram da Pizza Planet: close de pizza margherita com tomate fatiado, muçarela derretida e manjericão fresco">
+      <img src="assets/asset-efc2764e05.jpg" srcset="assets/asset-279cb26112.jpg 480w, assets/asset-efc2764e05.jpg 726w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 31vw" width="726" height="904" loading="lazy" decoding="async" alt="Foto real do Instagram da Pizza Planet: close de pizza margherita com tomate fatiado, muçarela derretida e manjericão fresco">
       <figcaption><b>Margherita</b><span>Tomate fatiado, muçarela derretida e manjericão fresco, no close do perfil oficial.</span></figcaption>
     </figure>
     <figure class="g-card reveal">
-      <img src="assets/asset-2f7e34dd4b.jpg" width="640" height="1136" loading="lazy" alt="Foto real do Instagram da Pizza Planet: vista aérea da fachada à noite, com totem e letreiro luminoso na Av. Brasil">
+      <img src="assets/asset-2f7e34dd4b.jpg" srcset="assets/asset-57819d23e5.jpg 480w, assets/asset-2f7e34dd4b.jpg 640w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 31vw" width="640" height="1136" loading="lazy" decoding="async" alt="Foto real do Instagram da Pizza Planet: vista aérea da fachada à noite, com totem e letreiro luminoso na Av. Brasil">
       <figcaption><b>A estação à noite</b><span>Fachada acesa e totem na Av. Brasil, 975 — Iguaçu, do jeito que o perfil apresenta a casa.</span></figcaption>
     </figure>
   </div>
@@ -870,7 +934,7 @@ footer.site{border-top:1.5px solid var(--line);background:rgba(18,4,42,.72);posi
   <h2 class="reveal">Pronto pra<br><span class="hl">decolar?</span></h2>
   <p class="reveal">A estação abre <strong>todos os dias, das 19h às 23h</strong>, na Av. Brasil, 975 — Iguaçu, Ipatinga-MG. Chama no WhatsApp, monta a missão e vem provar por que é <strong>a melhor do universo</strong>.</p>
   <div class="finale-ctas reveal">
-    <a class="btn btn-wa magnetic" data-ga-cta="fecho-whatsapp" href="https://wa.me/5531990654474?text=Ol%C3%A1!%20Quero%20pedir%20na%20Pizza%20Planet%20%F0%9F%9A%80%F0%9F%8D%95" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+    <a class="btn btn-wa btn-primary magnetic" data-ga-cta="fecho-whatsapp" href="https://wa.me/5531990654474?text=Ol%C3%A1!%20Quero%20pedir%20na%20Pizza%20Planet%20%F0%9F%9A%80%F0%9F%8D%95" target="_blank" rel="noopener">Pedir no WhatsApp</a>
     <a class="btn btn-ghost magnetic" data-ga-cta="fecho-maps" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+Planet+Av.+Brasil+975+Igua%C3%A7u+Ipatinga+MG" target="_blank" rel="noopener">Como chegar</a>
   </div>
   <div class="contact-grid">
@@ -930,8 +994,8 @@ var p=0,iv=setInterval(function(){
   p=Math.min(100,p+Math.random()*22+8);
   bar.style.width=p+"%";pct.textContent=Math.floor(p);
   if(p>=100){clearInterval(iv);setTimeout(function(){loader.classList.add("done");},reduced?0:220);}
-},reduced?30:150);
-setTimeout(function(){loader.classList.add("done");},3200);
+},reduced?30:90);
+setTimeout(function(){loader.classList.add("done");},1900);
 
 /* ---------- menu mobile ---------- */
 var menuBtn=document.getElementById("menuBtn"),menuNav=document.getElementById("menuNav");
@@ -952,10 +1016,10 @@ document.getElementById("marqueeTrack").innerHTML=half+half;
 /* ---------- estrelas com parallax ---------- */
 var cv=document.getElementById("stars"),ctx=cv.getContext("2d"),stars=[],W=0,H=0,scrollY0=0;
 function sizeStars(){
-  var dpr=Math.min(2,window.devicePixelRatio||1);
+  var dpr=Math.min(window.innerWidth<820?1.5:2,window.devicePixelRatio||1);
   W=window.innerWidth;H=window.innerHeight;
   cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
-  var n=Math.min(240,Math.floor(W*H/9000));
+  var n=Math.min(W<820?130:240,Math.floor(W*H/9000));
   stars=[];
   for(var i=0;i<n;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.4,d:Math.random()*.75+.15,tw:Math.random()*6.28});
 }
@@ -1018,7 +1082,11 @@ function onScroll(){
   rocket.style.transform="translate("+x+"px,"+y+"px) rotate("+rot+"deg)";
   rocket.style.left="0";rocket.style.top="0";
 }
-window.addEventListener("scroll",onScroll,{passive:true});
+var scrollTicking=false;
+window.addEventListener("scroll",function(){
+  if(scrollTicking)return;scrollTicking=true;
+  requestAnimationFrame(function(){scrollTicking=false;onScroll();revealSweep();});
+},{passive:true});
 window.addEventListener("resize",onScroll);
 cSub.innerHTML=chapters[0].sub;onScroll();
 
@@ -1034,7 +1102,6 @@ function revealSweep(){
     if(!el.classList.contains("in")&&el.getBoundingClientRect().top<window.innerHeight*1.35)el.classList.add("in");
   });
 }
-window.addEventListener("scroll",revealSweep,{passive:true});
 setTimeout(revealSweep,600);
 
 /* ---------- contadores ---------- */
